@@ -48,13 +48,12 @@
   };
   tick(); setInterval(tick, 1000);
 
-  // 布が赤から青へ
-  const turn = () => $("#cloth").classList.add("is-blue");
+  // 船が画面に入ったら日本へ進む
   const once = (el, fn, threshold) => new IntersectionObserver((es, o) => {
     if (es.some(e => e.isIntersecting)) { fn(); o.disconnect(); }
   }, { threshold }).observe(el);
-  if (reduced) { turn(); $("#ship").classList.add("is-go"); }
-  else { once($("#cloth"), () => setTimeout(turn, 900), .3); once($("#ship"), () => $("#ship").classList.add("is-go"), .6); }
+  if (reduced) { $("#ship").classList.add("is-go"); }
+  else { once($("#ship"), () => $("#ship").classList.add("is-go"), .6); }
 
   // 下部バーは最初と福袋の間は隠す
   const seen = new Map();

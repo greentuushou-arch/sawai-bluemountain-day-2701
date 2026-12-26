@@ -31,8 +31,6 @@ a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
 .fv h1{font-size:62px;line-height:1.28;letter-spacing:.03em}
 .cloth{position:relative;margin-top:-26px;aspect-ratio:1/.92;overflow:hidden;mix-blend-mode:multiply;-webkit-mask:linear-gradient(transparent 0,#000 12%,#000 90%,transparent);mask:linear-gradient(transparent 0,#000 12%,#000 90%,transparent)}
 .cloth img{position:absolute;left:0;bottom:-3%;width:100%}
-.cloth__blue{clip-path:polygon(0 0,0 0,-30% 100%,0 100%);transition:clip-path 2.4s cubic-bezier(.6,.05,.25,1)}
-.cloth.is-blue .cloth__blue{clip-path:polygon(0 0,130% 0,100% 100%,0 100%)}
 .fv__catch{position:relative;z-index:2;text-align:center;font-size:29px;font-weight:700;line-height:1.55;margin-top:-6px}
 .fv__catch span{display:block}
 .fv__catch .r{color:var(--red)}.fv__catch .b{color:var(--blue)}
